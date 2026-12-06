@@ -124,6 +124,10 @@ const COVER_ALTS: Record<string, string> = {
     "A festive Christmas dining table with a long tray centerpiece of candles, greenery and gold ornaments",
   "small-living-room-curtains":
     "A small living room with floor-to-ceiling sheer linen curtains on a rod mounted near the ceiling",
+  "small-living-room-coffee-table-ideas":
+    "Round oak nesting coffee tables beside a cream loveseat on a cream rug in a small bright living room with terracotta cushions and natural window light",
+  "small-living-room-ottoman-ideas":
+    "A cream bench storage ottoman with a wooden tray holding two coffee cups in front of a cream sofa with terracotta cushions in a small bright living room",
   "bedroom-wall-decor-ideas":
     "A bedroom with a gallery wall of framed botanical prints and an abstract piece above the bed",
   "above-sofa-wall-decor":
@@ -484,6 +488,10 @@ const COVER_ALTS: Record<string, string> = {
     "Layered geometric cardboard wall panels in kraft and cream on a terracotta living room wall above a cream sofa with terracotta cushions",
   "diy-dreamcatcher-wall-decor":
     "Large white boho dreamcatcher with a woven web, macrame fringe and cream feathers hanging above a bed with terracotta bedding against a warm terracotta wall",
+  "diy-feather-wall-decor":
+    "Oversized cream macrame feather wall hanging above a rattan bed in a bright boho bedroom with terracotta pillows and white walls",
+  "diy-pom-pom-wall-decor":
+    "A boho pom-pom wall hanging with cream, terracotta and dusty pink yarn pom-poms on a wooden branch above a bed with cream linen bedding against a sage green wall",
   "diy-tassel-wall-decor":
     "Cream, terracotta and dusty pink yarn tassels hanging in staggered rows from a driftwood branch on a terracotta wall above a cream linen sofa",
   "diy-christmas-gift-tags":
