@@ -1,6 +1,6 @@
 ---
 title: "How to Make Feather Wall Decor: 15 Ideas From $3"
-date: "2026-12-05"
+date: "2026-12-06"
 excerpt: "DIY feather wall decor: 15 wall-only feather projects from $3, with real costs, feather types, step-by-step macrame and yarn feathers, and hanging by weight."
 category: "DIY Projects"
 cluster: "wall-decor"

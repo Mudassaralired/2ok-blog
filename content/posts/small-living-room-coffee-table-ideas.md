@@ -1,6 +1,6 @@
 ---
 title: "12 Small Living Room Coffee Table Ideas That Actually Fit"
-date: "2026-12-05"
+date: "2026-12-06"
 excerpt: "12 small living room coffee table ideas from $40, with real sizes, prices and storage — pick a table that fits your sofa, your rug and your doorway."
 category: "Small Spaces"
 cluster: "small-living-room"
