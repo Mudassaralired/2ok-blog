@@ -39,10 +39,6 @@ export default function HomePage() {
           width: 192,
           height: 192,
         },
-        sameAs: [
-          "https://www.instagram.com/2ok.home/",
-          "https://www.pinterest.com/2okhome/",
-        ],
       },
     ],
   };

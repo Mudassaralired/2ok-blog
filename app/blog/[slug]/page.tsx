@@ -21,10 +21,6 @@ const AUTHOR = {
   url: `${SITE_URL}/author/mudassar-ali`,
   jobTitle: "Founder & Editor, 2ok Home",
   knowsAbout: ["Home Decor", "DIY", "Interior Styling", "Budget Decorating"],
-  sameAs: [
-    "https://www.instagram.com/2ok.home/",
-    "https://www.pinterest.com/2okhome/",
-  ],
 };
 
 type Props = { params: Promise<{ slug: string }> };
@@ -141,7 +137,6 @@ export default async function ArticlePage({ params }: Props) {
           url: AUTHOR.url,
           jobTitle: AUTHOR.jobTitle,
           knowsAbout: AUTHOR.knowsAbout,
-          sameAs: AUTHOR.sameAs,
         },
         publisher: {
           "@type": "Organization",

@@ -33,7 +33,6 @@ export default function AuthorPage() {
     description:
       "Home decor and DIY enthusiast writing practical, budget-friendly guides for real homes.",
     knowsAbout: ["Home Decor", "DIY", "Interior Styling", "Budget Decorating"],
-    sameAs: ["https://www.instagram.com/2ok.home/"],
   };
 
   return (
@@ -69,17 +68,10 @@ export default function AuthorPage() {
             big budgets, just light, texture, and small intentional choices.
           </p>
           <p>
-            Every guide is written for complete beginners and tested against
-            real-life constraints: rentals, small rooms, and tight budgets.
+            Every guide is written for complete beginners, with real-life
+            constraints in mind: rentals, small rooms, and tight budgets.
             When a project needs tools or materials, Mudassar lists exactly
             what to get and what it costs — no surprises.
-          </p>
-          <p>
-            Follow along on{" "}
-            <a href="https://www.instagram.com/2ok.home/">
-              Instagram @2ok.home
-            </a>{" "}
-            for daily decor inspiration.
           </p>
         </div>
       </div>
