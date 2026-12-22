@@ -492,6 +492,10 @@ const COVER_ALTS: Record<string, string> = {
     "Oversized cream macrame feather wall hanging above a rattan bed in a bright boho bedroom with terracotta pillows and white walls",
   "diy-pom-pom-wall-decor":
     "A boho pom-pom wall hanging with cream, terracotta and dusty pink yarn pom-poms on a wooden branch above a bed with cream linen bedding against a sage green wall",
+  "diy-hat-wall-decor":
+    "Staggered hat wall of straw sun hats, tan and terracotta felt fedoras and cream caps on wooden pegs above an entryway bench with a woven basket",
+  "cozy-winter-living-room-ideas":
+    "Cozy winter living room with cream boucle sofa, chunky knit throw, rust velvet cushions, warm lamps and flameless candles on a round ottoman",
   "diy-tassel-wall-decor":
     "Cream, terracotta and dusty pink yarn tassels hanging in staggered rows from a driftwood branch on a terracotta wall above a cream linen sofa",
   "diy-christmas-gift-tags":
