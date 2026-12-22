@@ -571,13 +571,12 @@ type HastNode = {
 };
 
 /** Rehype plugin:
- *  1) Wrap every article-body image in `.pin-figure` with a "Pin it" link,
- *     plus responsive Cloudinary srcset/sizes, intrinsic 1200x800 dimensions,
- *     and native `loading="lazy"` + `decoding="async"` for below-the-fold speed.
+ *  1) Wrap every article-body image in `.pin-figure`, plus responsive
+ *     Cloudinary srcset/sizes, intrinsic 1200x800 dimensions, and native
+ *     `loading="lazy"` + `decoding="async"` for below-the-fold speed.
  *  2) Wrap every GFM `<table>` in a keyboard-scrollable `.table-wrapper`
  *     (`tabindex="0"`, `role="region"`, `aria-label`) for responsive mobile UX. */
-function rehypeEnhanceArticle(options: { pageUrl: string; pageTitle: string }) {
-  const { pageUrl, pageTitle } = options;
+function rehypeEnhanceArticle() {
   return (tree: HastNode) => {
     const visit = (node: HastNode, inLink: boolean) => {
       if (!node.children) return;
@@ -606,13 +605,6 @@ function rehypeEnhanceArticle(options: { pageUrl: string; pageTitle: string }) {
           typeof child.properties?.src === "string"
         ) {
           const rawSrc = child.properties.src;
-          const media = rawSrc.startsWith("http")
-            ? rawSrc
-            : `${SITE_URL}${rawSrc.startsWith("/") ? "" : "/"}${rawSrc}`;
-          const alt =
-            typeof child.properties.alt === "string"
-              ? child.properties.alt
-              : "";
           const srcSet = cloudinarySrcSet(rawSrc, [480, 800, 1200]);
           child.properties = {
             ...child.properties,
@@ -628,29 +620,12 @@ function rehypeEnhanceArticle(options: { pageUrl: string; pageTitle: string }) {
             loading: "lazy",
             decoding: "async",
           };
-          const pinHref =
-            "https://www.pinterest.com/pin/create/button/?" +
-            `url=${encodeURIComponent(pageUrl)}` +
-            `&media=${encodeURIComponent(media)}` +
-            `&description=${encodeURIComponent(alt || pageTitle)}`;
           node.children[i] = {
             type: "element",
             tagName: "span",
             properties: { className: ["pin-figure"] },
             children: [
               child,
-              {
-                type: "element",
-                tagName: "a",
-                properties: {
-                  className: ["pin-btn"],
-                  href: pinHref,
-                  target: "_blank",
-                  rel: "noopener noreferrer",
-                  ariaLabel: "Save this image on Pinterest",
-                },
-                children: [{ type: "text", value: "Pin it" }],
-              },
             ],
           };
         } else {
@@ -674,10 +649,7 @@ export async function getPost(slug: string): Promise<Post | null> {
     .use(remarkRehype)
     // Custom hast plugin: cast keeps unified's processor generics (typed
     // for the mdast input tree) from rejecting a hast-tree transformer.
-    .use(rehypeEnhanceArticle as never, {
-      pageUrl: `${SITE_URL}/blog/${slug}`,
-      pageTitle: meta.title,
-    })
+    .use(rehypeEnhanceArticle as never)
     .use(rehypeSlug)
     .use(rehypeStringify)
     .process(content);

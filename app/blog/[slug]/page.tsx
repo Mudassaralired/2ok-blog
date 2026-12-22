@@ -90,13 +90,6 @@ export default async function ArticlePage({ params }: Props) {
   const faqItems = getFaqItems(meta.slug);
   const articleUrl = `${SITE_URL}/blog/${meta.slug}`;
   const categoryUrl = `${SITE_URL}/category/${slugify(meta.category)}`;
-  // Pinterest save link for the hero cover (in-article images get theirs
-  // from the rehypePinButtons plugin in lib/posts.ts).
-  const coverPinHref =
-    "https://www.pinterest.com/pin/create/button/?" +
-    `url=${encodeURIComponent(articleUrl)}` +
-    `&media=${encodeURIComponent(meta.cover)}` +
-    `&description=${encodeURIComponent(meta.title)}`;
 
   // Up to 4 related cards: same topical cluster first (interlinking),
   // then same category, then newest others.
@@ -282,15 +275,6 @@ export default async function ArticlePage({ params }: Props) {
             sizes="(max-width: 768px) 100vw, 768px"
             imgClassName="h-full w-full object-cover"
           />
-          <a
-            className="pin-btn"
-            href={coverPinHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Save this image on Pinterest"
-          >
-            Pin it
-          </a>
         </div>
       ) : null}
 
