@@ -504,6 +504,8 @@ const COVER_ALTS: Record<string, string> = {
     "Flat lay of handmade Christmas gift tags — stamped kraft tags, white clay tags, wood slice tags and dried orange slice tags — arranged on cream linen with twine, cinnamon sticks and pine sprigs",
   "renter-friendly-lighting-ideas":
     "Small rented living room at dusk with a sage sofa lit by a plug-in wall sconce, arc floor lamp and table lamp in warm light",
+  "hang-rug-on-wall":
+    "Rust red, navy and cream geometric kilim rug hanging flat on a warm white wall above a cream linen sofa",
 };
 
 export function coverAlt(slug: string, fallback: string): string {
