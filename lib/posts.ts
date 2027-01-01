@@ -508,6 +508,8 @@ const COVER_ALTS: Record<string, string> = {
     "Rust red, navy and cream geometric kilim rug hanging flat on a warm white wall above a cream linen sofa",
   "small-living-room-side-table-ideas":
     "Small living room with a sage green sofa and a slim round oak pedestal side table holding a brass lamp, mug and book",
+  "hang-mirror-on-wall":
+    "Large arched brass-framed mirror hanging above a cream linen sofa with a terracotta cushion in a sunlit living room",
 };
 
 export function coverAlt(slug: string, fallback: string): string {
